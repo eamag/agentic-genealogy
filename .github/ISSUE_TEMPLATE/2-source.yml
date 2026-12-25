@@ -1,0 +1,26 @@
+name: A source, or a correction
+description: An archive, database or site that is new here, or a fact that has changed.
+title: "Source: "
+labels: [source]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Address or name
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it hold, or what is wrong now?
+      description: Region, years, kinds of records, price, access.
+    validations: {required: true}
+  - type: textarea
+    id: traps
+    attributes:
+      label: What should people know before they use it?
+      placeholder: Search in Cyrillic. The list shows only 10 results per page.
+  - type: input
+    id: checked
+    attributes:
+      label: When did you check it?
+      placeholder: 2026-12-25

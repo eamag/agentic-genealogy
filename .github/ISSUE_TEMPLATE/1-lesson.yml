@@ -1,0 +1,43 @@
+name: I did it differently, or it did not work
+description: A method, a trick or a failure from your own search. 3 minutes, no Git.
+title: "Lesson: "
+labels: [lesson]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Write "the grandfather", not his name. No contacts, photos or DNA data. Any language is fine.
+  - type: textarea
+    id: did
+    attributes:
+      label: What did you do?
+      description: Enough detail for another person to repeat it.
+    validations: {required: true}
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: A find, a wrong person or nothing. All three help.
+    validations: {required: true}
+  - type: input
+    id: coverage
+    attributes:
+      label: How much did you look at?
+      placeholder: The first page of 7
+  - type: input
+    id: region
+    attributes:
+      label: Region and years
+      placeholder: Urals, 1890-1920
+  - type: textarea
+    id: limits
+    attributes:
+      label: Where does it not work?
+      placeholder: I do not know
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before you send
+      options:
+        - label: There is no data about living or private people here.
+          required: true

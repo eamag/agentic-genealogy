@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Case data NEVER belongs in this repo — keep your real family outside the checkout.
+# These names catch the common mistake of putting a live registry here.
+people.json
+!example/people.json
+/research_log/
+/case/
+/cases/
+*.ged
+*.gedcom
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

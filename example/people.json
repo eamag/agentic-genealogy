@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "version": "1.0",
+    "updated": "2026-12-25",
+    "root": "demo-you",
+    "note": "SYNTHETIC DEMO FAMILY. Every person, place, date, and DNA match below is invented to show the format. It is not anyone's real family."
+  },
+  "persons": [
+    {
+      "id": "demo-you",
+      "name": {"surname": "Sokolov", "given": "Demo", "patronymic": "", "birth_surname": "", "aka": []},
+      "sex": "M", "display": "Demo Sokolov (you)", "role": "self",
+      "generation": 0, "lines": [1], "side": "ours", "kind": "person",
+      "confidence": "documented", "living": true,
+      "mask": {"words": ["Demo"], "as": "You"},
+      "places": [], "sources": [], "note": "The root person. Living, so masked in every export."
+    },
+    {
+      "id": "demo-grandmother",
+      "name": {"surname": "Sokolova", "given": "Vera", "patronymic": "Petrovna", "birth_surname": "", "aka": []},
+      "sex": "F", "display": "Vera Petrovna Sokolova", "role": "grandmother",
+      "generation": -2, "lines": [1], "side": "ours", "kind": "person",
+      "confidence": "probable", "living": false,
+      "birth": {"year": null, "year_min": 1915, "year_max": 1918, "approx": true, "place": "verkhniy-log"},
+      "death": {"year": 1989, "place": "verkhniy-log"},
+      "places": ["verkhniy-log"],
+      "sources": ["findings_demo.json#demo-grandmother"],
+      "note": "Birth year disputed between the certificate and the family. See hyp-grandmother-birth-year."
+    },
+    {
+      "id": "demo-great-grandmother",
+      "name": {"surname": "Sokolova", "given": "Maria", "patronymic": "Ivanovna", "birth_surname": "", "aka": []},
+      "sex": "F", "display": "Maria Ivanovna Sokolova", "role": "great-grandmother",
+      "generation": -3, "lines": [1], "side": "ours", "kind": "person",
+      "confidence": "documented", "living": false,
+      "birth": {"year": null, "year_min": 1888, "year_max": 1895, "approx": true, "place": "verkhniy-log"},
+      "death": {"year": 1961, "place": "verkhniy-log"},
+      "places": ["verkhniy-log"],
+      "sources": ["findings_demo.json#demo-great-grandmother"],
+      "note": "Named as the mother in the 1916 baptism of her child."
+    },
+    {
+      "id": "demo-dna-match",
+      "name": {"surname": "Sokolov", "given": "", "patronymic": "", "birth_surname": "", "aka": []},
+      "sex": "U", "display": "a DNA match (the Sokolov line, another region)", "role": "dna match",
+      "generation": -1, "lines": [1], "side": "shared", "kind": "person",
+      "confidence": "hypothesis", "living": true,
+      "mask": {"words": ["match"], "as": "the match"},
+      "places": ["tomsk-region"],
+      "sources": ["findings_demo.json#dna"],
+      "note": "Living, masked. Link to our line is a hypothesis, see hyp-sokolov-bridge."
+    }
+  ],
+  "relations": [
+    {
+      "type": "parent", "parent": "demo-grandmother", "child": "demo-you-parent-placeholder",
+      "evidence": "family", "independence_group": "family-memory",
+      "source": "findings_demo.json#demo-grandmother",
+      "note": "Placeholder omitted from this demo; shown only to illustrate a parent relation."
+    },
+    {
+      "type": "parent", "parent": "demo-great-grandmother", "child": "demo-grandmother",
+      "evidence": "document", "independence_group": "sokolov-1916-baptism",
+      "source": "findings_demo.json#demo-grandmother",
+      "note": "The 1916 baptism names Maria Ivanovna as the mother."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "hyp-grandmother-birth-year",
+      "question": "Was the grandmother born 1915 (certificate) or ~1918 (family)?",
+      "variants": [
+        {"status": "open", "claim": "1915 per the certificate",
+         "for": ["the certificate carries this date"], "against": ["three relatives say she was younger"]},
+        {"status": "open", "claim": "~1918 per family",
+         "for": ["three relatives agree"], "against": ["no document yet"]}
+      ],
+      "would_settle": "the earliest document predating the certificate that carries an age and a parent's name"
+    },
+    {
+      "id": "hyp-sokolov-bridge",
+      "question": "How does the DNA match connect to our Sokolov line?",
+      "variants": [
+        {"status": "open", "claim": "shared great-great-grandparent via Verkhniy Log",
+         "for": ["45 cM; the match's tree holds a Sokolov"], "against": ["no document names the bridge"]},
+        {"status": "rejected", "claim": "the match is a sibling of the grandmother",
+         "for": [], "against": ["the cM is far too low for a sibling"]}
+      ],
+      "would_settle": "a record naming a common ancestor, or the match's relative naming the link"
+    }
+  ],
+  "dna_matches": [
+    {"id": "dna-demo-1", "person": "demo-dna-match", "cm": 45, "largest_segment": 18,
+     "tree": "partial", "state": "letter sent",
+     "note": "Small but named: the tree holds the surname Sokolov in the right region. Worth a letter."}
+  ],
+  "aliases": [
+    {"old_id": "grandma", "is_now": "demo-grandmother", "why": "renamed to a stable id"}
+  ]
+}

@@ -1,0 +1,100 @@
+# agentic-genealogy
+
+**Find your family history with an AI agent — without fooling yourself.**
+
+This is the method one family used to go from a handful of half-remembered names to a
+documented tree: parish books, war records, deportation and repression files, DNA matches,
+hired archivists, and letters to living relatives — all driven by AI agents, but held to a
+discipline that stops the agent from inventing kin.
+
+It is written for the former USSR (Russian Empire, Soviet Union, and the countries after it),
+where records are scattered, half-digitized, in Cyrillic, and often behind a archive desk —
+but the discipline is general.
+
+This repository is the **method, the data formats, and the archive catalog**. It contains
+**no family data** — only a small synthetic example so you can run it.
+
+> **Tried it on your family? Tell us what was different.** Five sentences are enough, no Git needed.
+> [Send a note](CONTRIBUTING.md).
+
+---
+
+## Two ways to do this
+
+**Left — do it yourself (free, this repo).**
+Clone this repo, point your own coding agent at it (Claude Code, Codex, or any agent that can
+read files and the web), and follow the rules in [`docs/`](docs/). You keep a registry of people
+([`formats/registry.md`](formats/registry.md)), a research log of every check you ran
+([`formats/research-log.md`](formats/research-log.md)), and you let the discipline in
+[`docs/01-principles.md`](docs/01-principles.md) keep the agent honest.
+
+**Right — let a product do the heavy part (fast, paid).**
+If you do not want to wire up agents, data sources and a graph yourself, a platform can do it.
+[Improvado](https://improvado.io) connects your data sources, builds a knowledge graph, and runs
+an agent that reads records and writes **verified facts onto the graph** — the same
+"an agent metabolizes records into facts on one graph" idea this method rests on
+(we call that idea [Token Metabolism](ECOSYSTEM.md#token-metabolism--facts-on-a-graph)).
+Same discipline, less plumbing.
+
+Both paths use the exact rules in this repo. The product just removes the setup.
+
+---
+
+## Why a discipline, not just "ask the AI"
+
+An agent that researches your family will, left alone, make a find sound bigger than it was,
+hand you a big table instead of a result, mistake a spelling coincidence for kinship, and quietly
+fail to tell you how much of a source it actually read. These are not hypotheticals — they are the
+five real failures catalogued in
+[`docs/02-how-an-agent-misleads-you.md`](docs/02-how-an-agent-misleads-you.md).
+
+The whole method is one rule, applied everywhere:
+
+> **Every conclusion carries three things: the source, the part you actually looked at (coverage),
+> and an explicit status — and it stays visible why an earlier conclusion later changed.**
+
+---
+
+## What is inside
+
+| Doc | What it gives you |
+|---|---|
+| [01 Principles](docs/01-principles.md) | The hard rules every agent and researcher follows |
+| [02 How an agent misleads you](docs/02-how-an-agent-misleads-you.md) | The five real failures, and the check against each |
+| [03 Evidence and coverage](docs/03-evidence-and-coverage.md) | Source + coverage + status; independence; namesakes |
+| [04 DNA](docs/04-dna.md) | Why a small named match beats a big anonymous one; no cM threshold |
+| [05 Privacy](docs/05-privacy.md) | Living people, masking, text-only contact, read-only agents |
+| [06 Archives and databases](docs/06-archives-and-databases.md) | The public bases and archives, with their real gotchas |
+| [07 Economics](docs/07-economics.md) | What costs money, when to pay, the "deciding sentence" and stop rule |
+| [08 Geography and time](docs/08-geography-and-time.md) | Mapping people onto places and a timeline |
+| [formats/](formats/) | `people.json` registry, research log, and findings formats |
+| [example/](example/) | A synthetic family so the formats are runnable |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How to send back what you learned — three ways, one of them needs no Git |
+| [field-notes/](field-notes/) | What people tried on their own families, each with coverage and status |
+| [sources/](sources/) | Archives and databases people added or corrected, with access and price |
+| [ECOSYSTEM.md](ECOSYSTEM.md) | Related work: DenisSergeevitch's skill, Improvado, Token Metabolism |
+
+## Quickstart (do-it-yourself path)
+
+1. Read [`docs/01-principles.md`](docs/01-principles.md) and
+   [`docs/02-how-an-agent-misleads-you.md`](docs/02-how-an-agent-misleads-you.md). Twenty minutes.
+   Everything else is reference.
+2. Copy [`example/people.json`](example/people.json) to your own case folder **outside this repo**
+   and replace the synthetic family with the two or three people you are sure of.
+3. Give your agent this repo and the task: *"Research person X. Follow every rule in docs/.
+   Log every check in the research-log format. Never state kinship on one source."*
+4. Read back the log. If a conclusion has no coverage, it is not a conclusion yet.
+
+> **Did a step fail, or did you find a better one?** Ask your agent:
+> *"Read `agents/contribute-back.md` and draft a note."* You see the text before anything is sent.
+
+## A word on honesty
+
+This method exists because an AI agent is a fast, tireless researcher that is also a confident liar
+when you let it be. The rules here are the scar tissue: each one comes from a real way an agent, or a
+human in a hurry, got a family tree wrong. Keep them and the agent becomes trustworthy. Drop them and
+you will build a beautiful tree of people who were never related.
+
+## License
+
+MIT — see [LICENSE](LICENSE). Use it, fork it, improve it, send the improvement back.
