@@ -8,6 +8,9 @@
 [![Watch the film](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://youtu.be/VIDEO_ID)
 (GitHub README cannot play an embedded iframe; a thumbnail that links to YouTube is the convention.) -->
 
+> **Full story, the film, and a live family map → [agentic-genealogy on dkravt.ai](https://dkravt.ai/agentic-genealogy/).**
+> This repo is the technical home (method, formats, archive catalog); the site is the walk-through.
+
 This is the method one family used to go from a handful of half-remembered names to a
 documented tree: parish books, war records, deportation and repression files, DNA matches,
 hired archivists, and letters to living relatives — all driven by AI agents, but held to a
