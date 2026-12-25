@@ -2,6 +2,12 @@
 
 **Find your family history with an AI agent — without fooling yourself.**
 
+> ▶ **Watch the film** *(coming to YouTube)* — how one family went from a handful of
+> half-remembered names to a documented tree, with AI agents.
+<!-- When the film is live on YouTube, replace the line above with a clickable thumbnail:
+[![Watch the film](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://youtu.be/VIDEO_ID)
+(GitHub README cannot play an embedded iframe; a thumbnail that links to YouTube is the convention.) -->
+
 This is the method one family used to go from a handful of half-remembered names to a
 documented tree: parish books, war records, deportation and repression files, DNA matches,
 hired archivists, and letters to living relatives — all driven by AI agents, but held to a
