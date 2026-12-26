@@ -2,11 +2,12 @@
 
 **Find your family history with an AI agent — without fooling yourself.**
 
-> ▶ **Watch the film** *(coming to YouTube)* — how one family went from a handful of
-> half-remembered names to a documented tree, with AI agents.
-<!-- When the film is live on YouTube, replace the line above with a clickable thumbnail:
-[![Watch the film](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://youtu.be/VIDEO_ID)
-(GitHub README cannot play an embedded iframe; a thumbnail that links to YouTube is the convention.) -->
+▶ **Watch the film** — where one family tree came from, with AI agents:
+
+| English | Русский |
+|:--:|:--:|
+| [![Where my tree came from](https://img.youtube.com/vi/GROqVLBTnNc/hqdefault.jpg)](https://www.youtube.com/shorts/GROqVLBTnNc) | [![Откуда взялось моё дерево](https://img.youtube.com/vi/--nQjr6KWSA/hqdefault.jpg)](https://www.youtube.com/shorts/--nQjr6KWSA) |
+| [Where my tree came from ↗](https://www.youtube.com/shorts/GROqVLBTnNc) | [Откуда взялось моё дерево ↗](https://www.youtube.com/shorts/--nQjr6KWSA) |
 
 > **Full story, the film, and a live family map → [agentic-genealogy on dkravt.ai](https://dkravt.ai/agentic-genealogy/).**
 > This repo is the technical home (method, formats, archive catalog); the site is the walk-through.
